@@ -25,7 +25,3 @@ Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main 
   year      = {2027}
 }
 ```
-
-## Contact
-
-Byungchul Tak (corresponding author): bctak@knu.ac.kr
