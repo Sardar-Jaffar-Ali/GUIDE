@@ -1,8 +1,6 @@
 # GUIDE: Gain- and Utility-Informed On-Demand Collaboration for Heterogeneous Federated Medical Learning
 
-**Sardar Jaffar Ali, Syed Muhammad Raza, Jong Taek Lee, Jeonggeun Kim, Byungchul Tak**
 
-Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track.
 
 ## Contents
 
@@ -15,13 +13,4 @@ Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main 
   - full client-wise results
   - peer-head download patterns
 
-## Citation
-
-```bibtex
-@inproceedings{ali2027guide,
-  title     = {{GUIDE}: Gain- and Utility-Informed On-Demand Collaboration for Heterogeneous Federated Medical Learning},
-  author    = {Ali, Sardar Jaffar and Raza, Syed Muhammad and Lee, Jong Taek and Kim, Jeonggeun and Tak, Byungchul},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
-}
 ```
